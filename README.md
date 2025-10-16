@@ -1,4 +1,4 @@
-#  Food Rating App
+#  Store Rating App
 
 A full-stack food rating platform built with **React, Node.js, Express, and MySQL**.  
 Users can browse stores and rate them, Owners can view ratings on their stores, and Admins can manage users and stores.
